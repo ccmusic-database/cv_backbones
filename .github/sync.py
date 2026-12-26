@@ -14,14 +14,14 @@ def sync(mstk: str, hftk: str):
         HubApi().upload_file(
             path_or_fileobj=f"./{file}",
             path_in_repo=file,
-            repo_id="monetjoe/cv_backbones",
+            repo_id="ccmusic-database/cv_backbones",
             repo_type="dataset",
             token=mstk,
         )
         HfApi().upload_file(
             path_or_fileobj=f"./{file}",
             path_in_repo=file,
-            repo_id="monetjoe/cv_backbones",
+            repo_id="ccmusic-database/cv_backbones",
             repo_type="dataset",
             token=hftk,
         )
